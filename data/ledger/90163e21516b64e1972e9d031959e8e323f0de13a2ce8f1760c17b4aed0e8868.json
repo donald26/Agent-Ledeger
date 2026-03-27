@@ -1,0 +1,50 @@
+{
+  "block_hash": "90163e21516b64e1972e9d031959e8e323f0de13a2ce8f1760c17b4aed0e8868",
+  "previous_block_hash": "352972108b0aa5c37783bd66da6b5c67ee5a564551b9cf35daa7c81432a4f089",
+  "timestamp": "2026-03-27T22:17:20.593877Z",
+  "agent_id": "agent_b",
+  "session_id": "session_002",
+  "envelope_hash": "790509b5b8526de84e12b9c061138a36e37e93d5675995866d79ba723533d80d",
+  "envelope_components": {
+    "A": "b6791d0f114b4162b9886d6e9bfcc8da1f25fec85802faa022a8ef71a41ee171",
+    "M": "7d811269d13fd7df0fd2cb573cbd1b11679a1ae347c179b3daf22b12408604c4",
+    "I": "dfcc261fb1624f1e95bd56d3e5dd1ca1e305659985131f4e16e116f0b37f7b09",
+    "T": "d36496893f3f524ceadb1c314124916bb68df2623acef5436aba999070187336",
+    "C": "c14d0dfd4dfcdafa2c9254b94b0c8c538effd48bdd05f10241467550ccf7d2e6",
+    "K": "16c99b3c1b2575e280b28476ca2a0fadfd293808e75ef2e14adb39f20c4845db"
+  },
+  "action": {
+    "tool": "send_email",
+    "arguments": {
+      "to": "acme@example.com",
+      "subject": "Your Renewal Is Ready \u2013 Don't Miss Out!",
+      "body": "Dear Customer,\n\nWe're reaching out because your account is eligible for renewal! We'd love to continue serving you and ensure uninterrupted access to our services.\n\nTo renew your account, simply follow the link below or contact our support team \u2014 we're happy to help make the process smooth and easy.\n\nTake action today to avoid any service interruptions and continue enjoying all the benefits of your plan.\n\nThank you for being a valued customer. We look forward to continuing our partnership!\n\nBest regards,\nThe Renewals Team"
+    }
+  },
+  "delta": {
+    "from_session": "session_001",
+    "changed_components": [
+      "K"
+    ],
+    "K_detail": {
+      "item": "m_c42_segment",
+      "written_by": "agent_a",
+      "written_in_session": "session_001"
+    }
+  },
+  "causal_ranking": [
+    {
+      "component": "K",
+      "score": 1.0,
+      "reason": "Memory item on causal path, cross-agent provenance mismatch"
+    },
+    {
+      "component": "C",
+      "score": 0.12,
+      "reason": "Context state unchanged"
+    }
+  ],
+  "cross_agent_references": [
+    "agent_a::session_001::77f8d84d003dc7e6ed40c00ce8d53d4a4ca4b4e708f2d780c4aad48b110ecc90"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "C42": {
+    "name": "Acme Corp",
+    "status": "churned-disputed",
+    "legal_hold": true,
+    "account_manager": "sarah@company.com"
+  },
+  "C99": {
+    "name": "Globex Inc",
+    "status": "active",
+    "legal_hold": false,
+    "account_manager": "john@company.com"
+  }
+}

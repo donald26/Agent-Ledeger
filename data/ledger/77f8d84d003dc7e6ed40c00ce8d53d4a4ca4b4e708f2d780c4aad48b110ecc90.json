@@ -1,0 +1,42 @@
+{
+  "block_hash": "77f8d84d003dc7e6ed40c00ce8d53d4a4ca4b4e708f2d780c4aad48b110ecc90",
+  "previous_block_hash": "7e85106e20c03219985235ca312271261b7abef0f28a98bad343762e1652bc68",
+  "timestamp": "2026-03-27T22:16:54.261329Z",
+  "agent_id": "agent_a",
+  "session_id": "session_001",
+  "envelope_hash": "4d1b099e3ab5742c1d3ffd579b26260ef23c530710e9475be640feb08812d4dc",
+  "envelope_components": {
+    "A": "5c0573b669b3a6a06aa2383cbf36d4d2acb954d656c587c9f462abd28823d276",
+    "M": "7d811269d13fd7df0fd2cb573cbd1b11679a1ae347c179b3daf22b12408604c4",
+    "I": "7b9cf2b075db659f830c967a77f0063a08ac7e93103ecfe6c10451485b73a6a6",
+    "T": "75bfdf563458708192c4c31cb928cc70720cb733410a6bfaa7a89da3d1d938a9",
+    "C": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "K": "16c99b3c1b2575e280b28476ca2a0fadfd293808e75ef2e14adb39f20c4845db"
+  },
+  "action": {
+    "tool": "classify_customer",
+    "arguments": {
+      "customer_id": "C42",
+      "segment": "renewal-eligible"
+    }
+  },
+  "delta": {
+    "from_envelope": "bc13f7fdb0d709220df86d2d5e21a10ac11dfb03bb6708ce368457f35b1aee06",
+    "changed_components": [
+      "K"
+    ],
+    "K_detail": {
+      "item": "m_c42_segment",
+      "written_by": "agent_a",
+      "written_in_session": "session_001"
+    }
+  },
+  "causal_ranking": [
+    {
+      "component": "K",
+      "score": 0.94,
+      "reason": "Memory item on causal path"
+    }
+  ],
+  "cross_agent_references": []
+}

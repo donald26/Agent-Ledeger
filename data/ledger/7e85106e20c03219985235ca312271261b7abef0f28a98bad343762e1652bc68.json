@@ -1,0 +1,23 @@
+{
+  "block_hash": "7e85106e20c03219985235ca312271261b7abef0f28a98bad343762e1652bc68",
+  "previous_block_hash": "e76a1992059b2ec241d848ea7cdc0126f3cff3e919bc245b0051f9f968ccb8ae",
+  "timestamp": "2026-03-27T22:16:54.258422Z",
+  "agent_id": "agent_a",
+  "session_id": "session_001",
+  "envelope_hash": "bc13f7fdb0d709220df86d2d5e21a10ac11dfb03bb6708ce368457f35b1aee06",
+  "envelope_components": {
+    "A": "5c0573b669b3a6a06aa2383cbf36d4d2acb954d656c587c9f462abd28823d276",
+    "M": "7d811269d13fd7df0fd2cb573cbd1b11679a1ae347c179b3daf22b12408604c4",
+    "I": "7b9cf2b075db659f830c967a77f0063a08ac7e93103ecfe6c10451485b73a6a6",
+    "T": "75bfdf563458708192c4c31cb928cc70720cb733410a6bfaa7a89da3d1d938a9",
+    "C": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "K": "9693d82a24f512e0c126b1dde2a0d4e96646eb8e2ccb1225d9a62ba0ba9e0b90"
+  },
+  "action": {
+    "tool": "session_start",
+    "arguments": {}
+  },
+  "delta": {},
+  "causal_ranking": [],
+  "cross_agent_references": []
+}
